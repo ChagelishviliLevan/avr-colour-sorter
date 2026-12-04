@@ -2,6 +2,11 @@
 
 An 8 MHz ATmega328PB reads a TCS230 colour sensor and controls two servos. The prototype firmware compares red and blue pulse widths to classify objects as red, pink, blue, or unknown. It reports the raw readings and classification over UART at 9600 baud.
 
+## Demo videos
+
+- **Hardware demo.** The prototype sends red, pink, and blue balls into separate bins. [Watch the colour sorter](media/colour-sorter-demo.mp4)
+- **Sensor bench test.** The serial monitor shows how the readings change as the sensor is moved between coloured targets. [Watch the sensor test](media/sensor-bench-test.mp4)
+
 ## Signal flow
 
 ```mermaid
