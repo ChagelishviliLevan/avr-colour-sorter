@@ -4,8 +4,17 @@ An 8 MHz ATmega328PB reads a TCS230 colour sensor and controls two servos. The p
 
 ## Demo videos
 
-- **Hardware demo.** The prototype sends red, pink, and blue balls into separate bins. [Watch the colour sorter](media/colour-sorter-demo.mp4)
-- **Sensor bench test.** The serial monitor shows how the readings change as the sensor is moved between coloured targets. [Watch the sensor test](media/sensor-bench-test.mp4)
+### Colour sorter in action
+
+The prototype sends red, pink, and blue balls into separate bins.
+
+https://github.com/user-attachments/assets/f563e82f-54d3-40b1-a6eb-6fdb0075ac0c
+
+### Sensor bench test
+
+The serial monitor shows how the readings change as the sensor is moved between coloured targets.
+
+https://github.com/user-attachments/assets/5b35e22d-26e3-4a10-999e-54e96e4dce45
 
 ## Signal flow
 
