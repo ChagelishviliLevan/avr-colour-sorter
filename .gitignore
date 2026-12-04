@@ -1,0 +1,9 @@
+.vs/
+*.atsuo
+*.pdsprj.*.workspace
+**/Project Backups/
+**/Release/
+
+/Code/ColourSensor/ColourSensor/Debug/
+/Servo/servo_control/servo_control/Debug/*
+!/Servo/servo_control/servo_control/Debug/servo_control.hex
